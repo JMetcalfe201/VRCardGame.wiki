@@ -37,3 +37,5 @@ The current models we have done are:
 
 ###From left to right, Boxy, Sunny, Dragon, Drill, Wizard:
 ![](http://i.imgur.com/X0ho5Rf.png)
+
+At the end of the project we hope to have at least 15 unique models with 2 variations each totaling 30 total monster models. With our current progress this seems like an achievable goal. 
