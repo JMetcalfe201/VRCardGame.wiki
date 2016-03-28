@@ -1,7 +1,5 @@
 #Creating a Virtual World
 
-***
-
 One of the most time consuming parts of making a game is creating a detailed world. When making a game world for Virtual Reality it must be much more detailed than a world for a conventional game. Virtual Reality gives the player depth perception which exposes a lot of the common tricks in game development. Many of these tricks were developed to increase rendering performance. Now that they cannot be used to the same extent we have multiple decreases in performance when we include the overhead incurred by the VR headset. The performance reduction can be substantial depending on the nature of the game and the environments being created. This poses a real problem considering the realtime nature of games. Smooth realtime performance is very important in VR games to reduce the chance of the user getting motion sick. 
 
 ##Performance
