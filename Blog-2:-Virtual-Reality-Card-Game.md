@@ -36,4 +36,37 @@ The current models we have done are:
 ###From left to right, Boxy, Sunny, Dragon, Drill, Wizard:
 ![](http://i.imgur.com/X0ho5Rf.png)
 
-At the end of the project we hope to have at least 15 unique models with 2 variations each totaling 30 total monster models. With our current progress this seems like an achievable goal. 
+At the end of the project we hope to have at least 15 unique models with 2 variations each totaling 30 total monster models. With our current progress this seems like an achievable goal.
+
+#Project Update and closing remarks:
+
+Since the writing of the previous piece, about a month has passed. We've been able to complete many of our pieces and have integrated even more of our changes. To start with, we have decorated the arena more. We have a scoreboard. We also have an info pane that gives card details that the player can bring up whenever they want. We also have a finished version of the Deck Builder application we've been building.
+
+###Drill and Lanceman on the field:
+![](http://i.imgur.com/3jonSs9.png)
+
+###Scoreboard:
+![](http://i.imgur.com/a7QvicT.png)
+
+###Info Pane for monsters:
+![](http://i.imgur.com/jCSyJhA.png)
+
+###Island with waterfall off in the distance:
+![](http://i.imgur.com/zMRTUQZ.png)
+
+###Deck Builder application:
+![](http://i.imgur.com/hh7BaaA.png)
+
+##Work done by the team
+
+Jackson - Handled most of the overhead, such as the equipment for the team, the project proposal, this blog post, and the yet-to-come technical report. Also built the Deck Builder application. We decided at the very end to release the Deck Builder as a separate piece right now, as it is a 2D menu and would feel very strange to interact with it in a 3D environment.
+
+John - Handled all of the networking. Designed our major models including the arena, scoreboard, surrounding area, the Wizard and Black Dragon model, and the info pane. John also wrote the first half of the blog, made the end of the year video, and did many more housekeeping details.
+
+Chris - Worked a lot on the rules and mechanics of how the game works. The way that the player interacts with the cards, ranging from drawing, to playing, to attacking, was handled by Chris.
+
+Xi - Xi became our main modeler after John switched hats. Xi made the remaining 10+ monsters that we currently have to play with. Xi also implemented our magic and trap cards effects.
+
+Through it all, even though we didn't meet all of our yearly goals, we still have a game that provides a fun experience for all to enjoy. If we had more time after this, we would expand the content to include all of the monsters we wanted along with our magic/trap cards. We'd probably also make Deck Builder be included into the main project and find a way to fit it into a 3D environment. Along with that, we would streamline networking with a network manager that matched people up automatically so that IPs don't have to be handled by players.
+
+With all that said, we still have a pretty complete game, just somewhat unpolished and somewhat lacking in content, but it has met all of our basic goals that we set out to do, along with a couple stretch goals.
